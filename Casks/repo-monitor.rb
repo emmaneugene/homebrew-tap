@@ -1,6 +1,6 @@
 cask "repo-monitor" do
-  version "0.2.0"
-  sha256 "c7bf072edca4f9176d9b830eaca8b791f0a7cf6ebede728e6312daf3847e908b"
+  version "0.2.1"
+  sha256 "0ae667441c5f7a4316db4fbe91f76c04d711b2c6fc277f7d378647372bd027a8"
 
   url "https://github.com/emmaneugene/repo-monitor/releases/download/v#{version}/Repo-Monitor-#{version}.zip"
   name "Repo Monitor"
